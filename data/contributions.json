@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T12:25:54.287046+00:00",
+  "fetched_at": "2026-12-20T12:31:39.299422+00:00",
   "total_contributions": 95,
   "longest_streak": 4,
   "current_streak": 1,
@@ -20,48 +20,6 @@
     "2026-12": 3
   },
   "days": [
-    {
-      "date": "2025-12-14",
-      "level": 0,
-      "count": 0,
-      "tooltip": "No contributions on December 14th."
-    },
-    {
-      "date": "2025-12-15",
-      "level": 0,
-      "count": 0,
-      "tooltip": "No contributions on December 15th."
-    },
-    {
-      "date": "2025-12-16",
-      "level": 0,
-      "count": 0,
-      "tooltip": "No contributions on December 16th."
-    },
-    {
-      "date": "2025-12-17",
-      "level": 0,
-      "count": 0,
-      "tooltip": "No contributions on December 17th."
-    },
-    {
-      "date": "2025-12-18",
-      "level": 0,
-      "count": 0,
-      "tooltip": "No contributions on December 18th."
-    },
-    {
-      "date": "2025-12-19",
-      "level": 0,
-      "count": 0,
-      "tooltip": "No contributions on December 19th."
-    },
-    {
-      "date": "2025-12-20",
-      "level": 0,
-      "count": 0,
-      "tooltip": "No contributions on December 20th."
-    },
     {
       "date": "2025-12-21",
       "level": 0,
@@ -2245,6 +2203,12 @@
       "level": 0,
       "count": 0,
       "tooltip": "No contributions on December 19th."
+    },
+    {
+      "date": "2026-12-20",
+      "level": 0,
+      "count": 0,
+      "tooltip": "No contributions on December 20th."
     }
   ]
 }
