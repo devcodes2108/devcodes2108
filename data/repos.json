@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-25T13:58:32.550679+00:00",
+  "fetched_at": "2026-12-26T13:21:25.264114+00:00",
   "total_repos": 13,
   "language_totals": {
-    "Python": 116832,
+    "Python": 117971,
     "TypeScript": 248571,
     "CSS": 44527,
     "JavaScript": 11767,
@@ -12,6 +12,27 @@
     "Jupyter Notebook": 87820
   },
   "repos": [
+    {
+      "name": "hackerrank-python-solutions",
+      "full_name": "devcodes2108/hackerrank-python-solutions",
+      "html_url": "https://github.com/devcodes2108/hackerrank-python-solutions",
+      "description": null,
+      "primary_language": "Python",
+      "languages": {
+        "Python": 3075
+      },
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "topics": [],
+      "created_at": "2026-11-01T09:50:55Z",
+      "updated_at": "2026-11-06T13:51:27Z",
+      "pushed_at": "2026-12-26T12:18:39Z",
+      "is_fork": false,
+      "size": 17,
+      "default_branch": "main"
+    },
     {
       "name": "devcodes2108",
       "full_name": "devcodes2108/devcodes2108",
@@ -28,30 +49,9 @@
       "topics": [],
       "created_at": "2026-08-31T21:49:08Z",
       "updated_at": "2026-11-12T16:23:57Z",
-      "pushed_at": "2026-12-24T14:00:39Z",
+      "pushed_at": "2026-12-25T13:58:34Z",
       "is_fork": false,
-      "size": 140,
-      "default_branch": "main"
-    },
-    {
-      "name": "hackerrank-python-solutions",
-      "full_name": "devcodes2108/hackerrank-python-solutions",
-      "html_url": "https://github.com/devcodes2108/hackerrank-python-solutions",
-      "description": null,
-      "primary_language": "Python",
-      "languages": {
-        "Python": 1936
-      },
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "open_issues": 0,
-      "topics": [],
-      "created_at": "2026-11-01T09:50:55Z",
-      "updated_at": "2026-11-06T13:51:27Z",
-      "pushed_at": "2026-12-09T15:00:56Z",
-      "is_fork": false,
-      "size": 16,
+      "size": 149,
       "default_branch": "main"
     },
     {
