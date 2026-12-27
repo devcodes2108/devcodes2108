@@ -93,18 +93,18 @@
 
     <!-- Month Labels -->
     <text x="42.0" y="42" fill="var(--text-muted)" font-size="9" class="mono-text">Dec</text>
-    <text x="70.0" y="42" fill="var(--text-muted)" font-size="9" class="mono-text">Jan</text>
-    <text x="126.0" y="42" fill="var(--text-muted)" font-size="9" class="mono-text">Feb</text>
-    <text x="182.0" y="42" fill="var(--text-muted)" font-size="9" class="mono-text">Mar</text>
-    <text x="252.0" y="42" fill="var(--text-muted)" font-size="9" class="mono-text">Apr</text>
-    <text x="308.0" y="42" fill="var(--text-muted)" font-size="9" class="mono-text">May</text>
-    <text x="378.0" y="42" fill="var(--text-muted)" font-size="9" class="mono-text">Jun</text>
-    <text x="434.0" y="42" fill="var(--text-muted)" font-size="9" class="mono-text">Jul</text>
-    <text x="490.0" y="42" fill="var(--text-muted)" font-size="9" class="mono-text">Aug</text>
-    <text x="560.0" y="42" fill="var(--text-muted)" font-size="9" class="mono-text">Sep</text>
-    <text x="616.0" y="42" fill="var(--text-muted)" font-size="9" class="mono-text">Oct</text>
-    <text x="672.0" y="42" fill="var(--text-muted)" font-size="9" class="mono-text">Nov</text>
-    <text x="742.0" y="42" fill="var(--text-muted)" font-size="9" class="mono-text">Dec</text>
+    <text x="56.0" y="42" fill="var(--text-muted)" font-size="9" class="mono-text">Jan</text>
+    <text x="112.0" y="42" fill="var(--text-muted)" font-size="9" class="mono-text">Feb</text>
+    <text x="168.0" y="42" fill="var(--text-muted)" font-size="9" class="mono-text">Mar</text>
+    <text x="238.0" y="42" fill="var(--text-muted)" font-size="9" class="mono-text">Apr</text>
+    <text x="294.0" y="42" fill="var(--text-muted)" font-size="9" class="mono-text">May</text>
+    <text x="364.0" y="42" fill="var(--text-muted)" font-size="9" class="mono-text">Jun</text>
+    <text x="420.0" y="42" fill="var(--text-muted)" font-size="9" class="mono-text">Jul</text>
+    <text x="476.0" y="42" fill="var(--text-muted)" font-size="9" class="mono-text">Aug</text>
+    <text x="546.0" y="42" fill="var(--text-muted)" font-size="9" class="mono-text">Sep</text>
+    <text x="602.0" y="42" fill="var(--text-muted)" font-size="9" class="mono-text">Oct</text>
+    <text x="658.0" y="42" fill="var(--text-muted)" font-size="9" class="mono-text">Nov</text>
+    <text x="728.0" y="42" fill="var(--text-muted)" font-size="9" class="mono-text">Dec</text>
 
     <!-- Day Labels (Mon, Wed, Fri) -->
     <text x="20" y="66" fill="var(--text-muted)" font-size="8.5" class="mono-text">Mon</text>
@@ -264,15 +264,15 @@
       <rect class="cell" x="336.0" y="62.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.277s;" />
       <rect class="cell" x="336.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.302s;" />
       <rect class="cell" x="336.0" y="90.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.327s;" />
-      <rect class="cell" x="336.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.352s;" />
-      <rect class="cell" x="336.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.377s;" />
+      <rect class="cell" x="336.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-3)" style="animation-delay: 0.352s;" />
+      <rect class="cell" x="336.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-3)" style="animation-delay: 0.377s;" />
       <rect class="cell" x="336.0" y="132.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.402s;" />
       <rect class="cell" x="350.0" y="48.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.264s;" />
       <rect class="cell" x="350.0" y="62.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.289s;" />
       <rect class="cell" x="350.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.314s;" />
       <rect class="cell" x="350.0" y="90.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.339s;" />
-      <rect class="cell" x="350.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-3)" style="animation-delay: 0.364s;" />
-      <rect class="cell" x="350.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-3)" style="animation-delay: 0.389s;" />
+      <rect class="cell" x="350.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.364s;" />
+      <rect class="cell" x="350.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.389s;" />
       <rect class="cell" x="350.0" y="132.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.414s;" />
       <rect class="cell" x="364.0" y="48.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.276s;" />
       <rect class="cell" x="364.0" y="62.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.301s;" />
@@ -285,14 +285,14 @@
       <rect class="cell" x="378.0" y="62.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.313s;" />
       <rect class="cell" x="378.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.338s;" />
       <rect class="cell" x="378.0" y="90.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.363s;" />
-      <rect class="cell" x="378.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.388s;" />
+      <rect class="cell" x="378.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-4)" style="animation-delay: 0.388s;" />
       <rect class="cell" x="378.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.413s;" />
       <rect class="cell" x="378.0" y="132.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.438s;" />
       <rect class="cell" x="392.0" y="48.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.300s;" />
       <rect class="cell" x="392.0" y="62.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.325s;" />
       <rect class="cell" x="392.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.350s;" />
       <rect class="cell" x="392.0" y="90.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.375s;" />
-      <rect class="cell" x="392.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-4)" style="animation-delay: 0.400s;" />
+      <rect class="cell" x="392.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.400s;" />
       <rect class="cell" x="392.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.425s;" />
       <rect class="cell" x="392.0" y="132.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.450s;" />
       <rect class="cell" x="406.0" y="48.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.312s;" />
@@ -309,14 +309,14 @@
       <rect class="cell" x="420.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.424s;" />
       <rect class="cell" x="420.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.449s;" />
       <rect class="cell" x="420.0" y="132.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.474s;" />
-      <rect class="cell" x="434.0" y="48.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.336s;" />
+      <rect class="cell" x="434.0" y="48.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-1)" style="animation-delay: 0.336s;" />
       <rect class="cell" x="434.0" y="62.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.361s;" />
       <rect class="cell" x="434.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.386s;" />
       <rect class="cell" x="434.0" y="90.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.411s;" />
       <rect class="cell" x="434.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.436s;" />
       <rect class="cell" x="434.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.461s;" />
       <rect class="cell" x="434.0" y="132.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.486s;" />
-      <rect class="cell" x="448.0" y="48.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-1)" style="animation-delay: 0.348s;" />
+      <rect class="cell" x="448.0" y="48.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.348s;" />
       <rect class="cell" x="448.0" y="62.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.373s;" />
       <rect class="cell" x="448.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.398s;" />
       <rect class="cell" x="448.0" y="90.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.423s;" />
@@ -327,46 +327,46 @@
       <rect class="cell" x="462.0" y="62.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.385s;" />
       <rect class="cell" x="462.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.410s;" />
       <rect class="cell" x="462.0" y="90.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.435s;" />
-      <rect class="cell" x="462.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.460s;" />
+      <rect class="cell" x="462.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-3)" style="animation-delay: 0.460s;" />
       <rect class="cell" x="462.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.485s;" />
       <rect class="cell" x="462.0" y="132.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.510s;" />
       <rect class="cell" x="476.0" y="48.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.372s;" />
       <rect class="cell" x="476.0" y="62.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.397s;" />
       <rect class="cell" x="476.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.422s;" />
       <rect class="cell" x="476.0" y="90.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.447s;" />
-      <rect class="cell" x="476.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-3)" style="animation-delay: 0.472s;" />
-      <rect class="cell" x="476.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.497s;" />
+      <rect class="cell" x="476.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-2)" style="animation-delay: 0.472s;" />
+      <rect class="cell" x="476.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-2)" style="animation-delay: 0.497s;" />
       <rect class="cell" x="476.0" y="132.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.522s;" />
       <rect class="cell" x="490.0" y="48.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.384s;" />
-      <rect class="cell" x="490.0" y="62.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.409s;" />
-      <rect class="cell" x="490.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.434s;" />
-      <rect class="cell" x="490.0" y="90.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.459s;" />
-      <rect class="cell" x="490.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-2)" style="animation-delay: 0.484s;" />
-      <rect class="cell" x="490.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-2)" style="animation-delay: 0.509s;" />
+      <rect class="cell" x="490.0" y="62.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-1)" style="animation-delay: 0.409s;" />
+      <rect class="cell" x="490.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-4)" style="animation-delay: 0.434s;" />
+      <rect class="cell" x="490.0" y="90.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-1)" style="animation-delay: 0.459s;" />
+      <rect class="cell" x="490.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-4)" style="animation-delay: 0.484s;" />
+      <rect class="cell" x="490.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.509s;" />
       <rect class="cell" x="490.0" y="132.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.534s;" />
       <rect class="cell" x="504.0" y="48.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.396s;" />
-      <rect class="cell" x="504.0" y="62.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-1)" style="animation-delay: 0.421s;" />
-      <rect class="cell" x="504.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-4)" style="animation-delay: 0.446s;" />
-      <rect class="cell" x="504.0" y="90.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-1)" style="animation-delay: 0.471s;" />
+      <rect class="cell" x="504.0" y="62.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.421s;" />
+      <rect class="cell" x="504.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.446s;" />
+      <rect class="cell" x="504.0" y="90.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.471s;" />
       <rect class="cell" x="504.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-4)" style="animation-delay: 0.496s;" />
-      <rect class="cell" x="504.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.521s;" />
-      <rect class="cell" x="504.0" y="132.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.546s;" />
+      <rect class="cell" x="504.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-3)" style="animation-delay: 0.521s;" />
+      <rect class="cell" x="504.0" y="132.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-4)" style="animation-delay: 0.546s;" />
       <rect class="cell" x="518.0" y="48.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.408s;" />
       <rect class="cell" x="518.0" y="62.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.433s;" />
-      <rect class="cell" x="518.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.458s;" />
-      <rect class="cell" x="518.0" y="90.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.483s;" />
-      <rect class="cell" x="518.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-4)" style="animation-delay: 0.508s;" />
-      <rect class="cell" x="518.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-3)" style="animation-delay: 0.533s;" />
-      <rect class="cell" x="518.0" y="132.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-4)" style="animation-delay: 0.558s;" />
+      <rect class="cell" x="518.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-4)" style="animation-delay: 0.458s;" />
+      <rect class="cell" x="518.0" y="90.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-4)" style="animation-delay: 0.483s;" />
+      <rect class="cell" x="518.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.508s;" />
+      <rect class="cell" x="518.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.533s;" />
+      <rect class="cell" x="518.0" y="132.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.558s;" />
       <rect class="cell" x="532.0" y="48.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.420s;" />
-      <rect class="cell" x="532.0" y="62.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.445s;" />
-      <rect class="cell" x="532.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-4)" style="animation-delay: 0.470s;" />
-      <rect class="cell" x="532.0" y="90.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-4)" style="animation-delay: 0.495s;" />
+      <rect class="cell" x="532.0" y="62.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-1)" style="animation-delay: 0.445s;" />
+      <rect class="cell" x="532.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.470s;" />
+      <rect class="cell" x="532.0" y="90.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.495s;" />
       <rect class="cell" x="532.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.520s;" />
       <rect class="cell" x="532.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.545s;" />
       <rect class="cell" x="532.0" y="132.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.570s;" />
       <rect class="cell" x="546.0" y="48.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.432s;" />
-      <rect class="cell" x="546.0" y="62.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-1)" style="animation-delay: 0.457s;" />
+      <rect class="cell" x="546.0" y="62.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.457s;" />
       <rect class="cell" x="546.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.482s;" />
       <rect class="cell" x="546.0" y="90.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.507s;" />
       <rect class="cell" x="546.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.532s;" />
@@ -406,14 +406,14 @@
       <rect class="cell" x="616.0" y="90.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.567s;" />
       <rect class="cell" x="616.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.592s;" />
       <rect class="cell" x="616.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.617s;" />
-      <rect class="cell" x="616.0" y="132.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.642s;" />
+      <rect class="cell" x="616.0" y="132.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-1)" style="animation-delay: 0.642s;" />
       <rect class="cell" x="630.0" y="48.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.504s;" />
       <rect class="cell" x="630.0" y="62.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.529s;" />
       <rect class="cell" x="630.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.554s;" />
       <rect class="cell" x="630.0" y="90.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.579s;" />
       <rect class="cell" x="630.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.604s;" />
       <rect class="cell" x="630.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.629s;" />
-      <rect class="cell" x="630.0" y="132.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-1)" style="animation-delay: 0.654s;" />
+      <rect class="cell" x="630.0" y="132.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.654s;" />
       <rect class="cell" x="644.0" y="48.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.516s;" />
       <rect class="cell" x="644.0" y="62.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.541s;" />
       <rect class="cell" x="644.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.566s;" />
@@ -421,32 +421,32 @@
       <rect class="cell" x="644.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.616s;" />
       <rect class="cell" x="644.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.641s;" />
       <rect class="cell" x="644.0" y="132.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.666s;" />
-      <rect class="cell" x="658.0" y="48.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.528s;" />
+      <rect class="cell" x="658.0" y="48.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-4)" style="animation-delay: 0.528s;" />
       <rect class="cell" x="658.0" y="62.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.553s;" />
-      <rect class="cell" x="658.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.578s;" />
+      <rect class="cell" x="658.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-2)" style="animation-delay: 0.578s;" />
       <rect class="cell" x="658.0" y="90.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.603s;" />
-      <rect class="cell" x="658.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.628s;" />
-      <rect class="cell" x="658.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.653s;" />
+      <rect class="cell" x="658.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-2)" style="animation-delay: 0.628s;" />
+      <rect class="cell" x="658.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-4)" style="animation-delay: 0.653s;" />
       <rect class="cell" x="658.0" y="132.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.678s;" />
-      <rect class="cell" x="672.0" y="48.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-4)" style="animation-delay: 0.540s;" />
+      <rect class="cell" x="672.0" y="48.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.540s;" />
       <rect class="cell" x="672.0" y="62.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.565s;" />
-      <rect class="cell" x="672.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-2)" style="animation-delay: 0.590s;" />
+      <rect class="cell" x="672.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.590s;" />
       <rect class="cell" x="672.0" y="90.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.615s;" />
-      <rect class="cell" x="672.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-2)" style="animation-delay: 0.640s;" />
-      <rect class="cell" x="672.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-4)" style="animation-delay: 0.665s;" />
+      <rect class="cell" x="672.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.640s;" />
+      <rect class="cell" x="672.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.665s;" />
       <rect class="cell" x="672.0" y="132.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.690s;" />
       <rect class="cell" x="686.0" y="48.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.552s;" />
-      <rect class="cell" x="686.0" y="62.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.577s;" />
-      <rect class="cell" x="686.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.602s;" />
+      <rect class="cell" x="686.0" y="62.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-3)" style="animation-delay: 0.577s;" />
+      <rect class="cell" x="686.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-3)" style="animation-delay: 0.602s;" />
       <rect class="cell" x="686.0" y="90.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.627s;" />
-      <rect class="cell" x="686.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.652s;" />
+      <rect class="cell" x="686.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-1)" style="animation-delay: 0.652s;" />
       <rect class="cell" x="686.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.677s;" />
       <rect class="cell" x="686.0" y="132.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.702s;" />
       <rect class="cell" x="700.0" y="48.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.564s;" />
-      <rect class="cell" x="700.0" y="62.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-3)" style="animation-delay: 0.589s;" />
-      <rect class="cell" x="700.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-3)" style="animation-delay: 0.614s;" />
+      <rect class="cell" x="700.0" y="62.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.589s;" />
+      <rect class="cell" x="700.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.614s;" />
       <rect class="cell" x="700.0" y="90.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.639s;" />
-      <rect class="cell" x="700.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-1)" style="animation-delay: 0.664s;" />
+      <rect class="cell" x="700.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.664s;" />
       <rect class="cell" x="700.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.689s;" />
       <rect class="cell" x="700.0" y="132.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.714s;" />
       <rect class="cell" x="714.0" y="48.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.576s;" />
@@ -456,17 +456,17 @@
       <rect class="cell" x="714.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.676s;" />
       <rect class="cell" x="714.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.701s;" />
       <rect class="cell" x="714.0" y="132.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.726s;" />
-      <rect class="cell" x="728.0" y="48.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.588s;" />
+      <rect class="cell" x="728.0" y="48.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-1)" style="animation-delay: 0.588s;" />
       <rect class="cell" x="728.0" y="62.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.613s;" />
       <rect class="cell" x="728.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.638s;" />
-      <rect class="cell" x="728.0" y="90.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.663s;" />
+      <rect class="cell" x="728.0" y="90.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-2)" style="animation-delay: 0.663s;" />
       <rect class="cell" x="728.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.688s;" />
       <rect class="cell" x="728.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.713s;" />
       <rect class="cell" x="728.0" y="132.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.738s;" />
-      <rect class="cell" x="742.0" y="48.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-1)" style="animation-delay: 0.600s;" />
+      <rect class="cell" x="742.0" y="48.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.600s;" />
       <rect class="cell" x="742.0" y="62.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.625s;" />
       <rect class="cell" x="742.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.650s;" />
-      <rect class="cell" x="742.0" y="90.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-2)" style="animation-delay: 0.675s;" />
+      <rect class="cell" x="742.0" y="90.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.675s;" />
       <rect class="cell" x="742.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.700s;" />
       <rect class="cell" x="742.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.725s;" />
       <rect class="cell" x="742.0" y="132.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.750s;" />
@@ -476,14 +476,8 @@
       <rect class="cell" x="756.0" y="90.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.687s;" />
       <rect class="cell" x="756.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.712s;" />
       <rect class="cell" x="756.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.737s;" />
-      <rect class="cell" x="756.0" y="132.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.762s;" />
+      <rect class="cell" x="756.0" y="132.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-1)" style="animation-delay: 0.762s;" />
       <rect class="cell" x="770.0" y="48.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.624s;" />
-      <rect class="cell" x="770.0" y="62.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.649s;" />
-      <rect class="cell" x="770.0" y="76.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.674s;" />
-      <rect class="cell" x="770.0" y="90.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.699s;" />
-      <rect class="cell" x="770.0" y="104.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.724s;" />
-      <rect class="cell" x="770.0" y="118.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-0)" style="animation-delay: 0.749s;" />
-      <rect class="cell" x="770.0" y="132.0" width="10.5" height="10.5" rx="2" fill="var(--lvl-1)" style="animation-delay: 0.774s;" />
     </g>
 
     <!-- Footer Bar: Summary & Legend -->
