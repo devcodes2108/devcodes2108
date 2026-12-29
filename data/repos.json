@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-28T16:52:46.738560+00:00",
+  "fetched_at": "2026-12-29T15:10:10.136469+00:00",
   "total_repos": 14,
   "language_totals": {
-    "Jupyter Notebook": 103300,
     "Python": 117971,
+    "Jupyter Notebook": 103300,
     "TypeScript": 248571,
     "CSS": 44527,
     "JavaScript": 11767,
@@ -12,6 +12,27 @@
     "Dockerfile": 739
   },
   "repos": [
+    {
+      "name": "devcodes2108",
+      "full_name": "devcodes2108/devcodes2108",
+      "html_url": "https://github.com/devcodes2108/devcodes2108",
+      "description": "Animated terminal-style GitHub profile README",
+      "primary_language": "Python",
+      "languages": {
+        "Python": 39301
+      },
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "topics": [],
+      "created_at": "2026-08-31T21:49:08Z",
+      "updated_at": "2026-11-12T16:23:57Z",
+      "pushed_at": "2026-12-28T16:52:49Z",
+      "is_fork": false,
+      "size": 178,
+      "default_branch": "main"
+    },
     {
       "name": "Pynative-Python-Questions",
       "full_name": "devcodes2108/Pynative-Python-Questions",
@@ -31,27 +52,6 @@
       "pushed_at": "2026-12-28T14:06:02Z",
       "is_fork": false,
       "size": 4,
-      "default_branch": "main"
-    },
-    {
-      "name": "devcodes2108",
-      "full_name": "devcodes2108/devcodes2108",
-      "html_url": "https://github.com/devcodes2108/devcodes2108",
-      "description": "Animated terminal-style GitHub profile README",
-      "primary_language": "Python",
-      "languages": {
-        "Python": 39301
-      },
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "open_issues": 0,
-      "topics": [],
-      "created_at": "2026-08-31T21:49:08Z",
-      "updated_at": "2026-11-12T16:23:57Z",
-      "pushed_at": "2026-12-27T13:30:58Z",
-      "is_fork": false,
-      "size": 167,
       "default_branch": "main"
     },
     {
